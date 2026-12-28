@@ -1,0 +1,9 @@
+r=17 q in [0.29412,0.50000): 801 (q,D,E) triples; (*) fails but TW holds: 0; neither: 0; largest val among (*)-passes: -0.95051 at (q,D,E)=(0.29411764705882354, 4, 4)
+r=18 q in [0.27778,0.50000): 891 (q,D,E) triples; (*) fails but TW holds: 0; neither: 0; largest val among (*)-passes: -1.02718 at (q,D,E)=(0.2777777777777778, 4, 4)
+r=19 q in [0.26316,0.50000): 981 (q,D,E) triples; (*) fails but TW holds: 0; neither: 0; largest val among (*)-passes: -1.01732 at (q,D,E)=(0.2631578947368421, 4, 4)
+r=20 q in [0.25000,0.50000): 1080 (q,D,E) triples; (*) fails but TW holds: 0; neither: 0; largest val among (*)-passes: -0.74985 at (q,D,E)=(0.25, 5, 5)
+r=21 q in [0.23810,0.50000): 1179 (q,D,E) triples; (*) fails but TW holds: 0; neither: 0; largest val among (*)-passes: -0.98623 at (q,D,E)=(0.23809523809523808, 5, 5)
+r=22 q in [0.22727,0.50000): 1287 (q,D,E) triples; (*) fails but TW holds: 0; neither: 0; largest val among (*)-passes: -1.13304 at (q,D,E)=(0.22727272727272727, 5, 5)
+r=23 q in [0.21739,0.50000): 1395 (q,D,E) triples; (*) fails but TW holds: 0; neither: 0; largest val among (*)-passes: -1.22221 at (q,D,E)=(0.21739130434782608, 5, 5)
+r=24 q in [0.20833,0.50000): 1512 (q,D,E) triples; (*) fails but TW holds: 0; neither: 0; largest val among (*)-passes: -1.24269 at (q,D,E)=(0.20833333333333334, 5, 5)
+SUMMARY C=5: ALL OK

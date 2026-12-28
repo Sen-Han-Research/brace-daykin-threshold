@@ -1,0 +1,240 @@
+How much of the range of Theorem 1.6 (general t, p <= 1/2, mu(K_0) >= mu(K_1)) is implied by the "shortcut":
+
+    non-trivial r-wise t-intersecting  =>  a-wise (N-a)-intersecting for 2 <= a <= r   (N = t + r),
+    K_1(a, N-a) = K_1(r, t),  and  AK (a = 2) / [KS] (a >= 3, p <= 1/2)  bound the measure by
+    sup_d mu_p(K_d(a, N-a)),   K_d(a, s) = { F : |F cap [s + a d]| >= s + (a-1) d }.
+
+The shortcut gives mu_p <= mu_p(K_1) at (N, p) iff for some a in [2, r] every K_d(a, N-a), d != 1, has measure
+<= mu_p(K_1).  NUMERICAL (floating point, log domain) -- not a proof.
+
+What is computed, for given r and p (p a decimal, treated as an exact rational where exactness matters):
+  * admissible N:  max(r+1, ceil(1/p + 1)) <= N <= floor((p^(1-r) - p)/q)   [exact rational arithmetic];
+  * d = 0:  p^(N-a) <= mu_p(K_1)  iff  p^(a-1) (N q + p) >= 1               [exact rational arithmetic];
+  * d >= 2: all integers 2 <= d <= DMULT*N (DMULT = 3) [floating point; log mu via lgamma and the tail sum of the
+    binomial distribution, summed downwards from j = d until the terms are below 1e-18 of the sum];
+    a family counts as "not larger" if log mu(K_d) - log mu(K_1) <= TOL (TOL = 1e-9); the smallest |difference|
+    met is reported, so that one can see that no decision is close to the tolerance;
+  * a = 2 is decided by the theorem of Ahlswede-Khachatrian/Filmus (K_1(2,N-2) is the largest Frankl family iff
+    1/(N-1) <= p <= 2/(N+1)); for N <= NFULL this is cross-checked by the same floating point evaluation.
+  * N: every admissible integer N <= NFULL (= 400); beyond NFULL a geometric sample (ratio 1.03), and between two
+    consecutive evaluated points with different status (= set of a that work) the change points are located by
+    bisection.  The covered ranges and the covered fraction beyond NFULL therefore assume that between two
+    consecutive sample points each a works on an interval of N (as it does for all N <= NFULL).
+  * a cross-check in exact integer arithmetic for N <= NEXACT (= 22), all 2 <= a <= r, d <= 3N.
+
+r=5 p=0.25: admissible N in [6,341] (336 values); all N<=341 evaluated
+   covered N: 6-7, 21-37, 85-163, 341
+   covered: 99 of 336 = 29.5%   (with a<=r-1 only: 98 = 29.2%);  first uncovered N: 8; N=341 covered: True
+   evaluated N at which a works:  a=2: [6,7];  a=3: [21,37];  a=4: [85,163];  a=5: [341,341]
+   provably uncovered (Proposition 1.14): (A) 8-20; (B_2) 9-20; (B_3) 41-84; (B_4) 169-340;  in total 229 of 336 = 68.2%;  contradictions with the computation: 0
+   checks: exact vs float for N<=22: 0 mismatches in 68 cases; a=2 AK criterion vs float, N<=341: 0 mismatches; smallest |log mu(K_d)-log mu(K_1)| at a decision: 0.00151; largest (maximising d)/N in a full scan: 0.095 (scan bound 3); full scans: 99
+r=5 p=0.3: admissible N in [6,175] (170 values); all N<=175 evaluated
+   covered N: 16-26, 53-98
+   covered: 57 of 170 = 33.5%   (with a<=r-1 only: 57 = 33.5%);  first uncovered N: 6; N=175 covered: False
+   evaluated N at which a works:  a=3: [16,26];  a=4: [53,98]
+   provably uncovered (Proposition 1.14): (A) 6-15; (B_2) 8-15; (B_3) 30-52; (B_4) 104-175;  in total 105 of 170 = 61.8%;  contradictions with the computation: 0
+   checks: exact vs float for N<=22: 0 mismatches in 68 cases; a=2 AK criterion vs float, N<=175: 0 mismatches; smallest |log mu(K_d)-log mu(K_1)| at a decision: 0.00212; largest (maximising d)/N in a full scan: 0.125 (scan bound 3); full scans: 64
+r=5 p=0.35: admissible N in [6,101] (96 values); all N<=101 evaluated
+   covered N: 13-19, 36-64
+   covered: 36 of 96 = 37.5%   (with a<=r-1 only: 36 = 37.5%);  first uncovered N: 6; N=101 covered: False
+   evaluated N at which a works:  a=3: [13,19];  a=4: [36,64]
+   provably uncovered (Proposition 1.14): (A) 6-12; (B_2) 7-12; (B_3) 24-35; (B_4) 70-101;  in total 51 of 96 = 53.1%;  contradictions with the computation: 0
+   checks: exact vs float for N<=22: 0 mismatches in 68 cases; a=2 AK criterion vs float, N<=101: 0 mismatches; smallest |log mu(K_d)-log mu(K_1)| at a decision: 0.000387; largest (maximising d)/N in a full scan: 0.154 (scan bound 3); full scans: 43
+r=5 p=0.385: admissible N in [6,73] (68 values); all N<=73 evaluated
+   covered N: 11-15, 28-49
+   covered: 27 of 68 = 39.7%   (with a<=r-1 only: 27 = 39.7%);  first uncovered N: 6; N=73 covered: False
+   evaluated N at which a works:  a=3: [11,15];  a=4: [28,49]
+   provably uncovered (Proposition 1.14): (A) 6-10; (B_2) 7-10; (B_3) 20-27; (B_4) 55-73;  in total 32 of 68 = 47.1%;  contradictions with the computation: 0
+   checks: exact vs float for N<=22: 0 mismatches in 68 cases; a=2 AK criterion vs float, N<=73: 0 mismatches; smallest |log mu(K_d)-log mu(K_1)| at a decision: 0.00173; largest (maximising d)/N in a full scan: 0.182 (scan bound 3); full scans: 32
+r=5 p=0.45: not in the range of Theorem 1.6(c) for t>=2; skipped
+r=5 p=0.5: not in the range of Theorem 1.6(c) for t>=2; skipped
+r=6 p=0.25: admissible N in [7,1365] (1359 values); all N<=400 evaluated, then 42 sample points (ratio 1.03) and bisection
+   covered N: 7, 21-37, 85-163, 341-673, 1365
+   covered: 431 of 1359 = 31.7%   (with a<=r-1 only: 430 = 31.6%);  first uncovered N: 8; N=1365 covered: True
+   evaluated N at which a works:  a=2: [7,7];  a=3: [21,37];  a=4: [85,163];  a=5: [341,673];  a=6: [1365,1365]
+   provably uncovered (Proposition 1.14): (A) 8-20; (B_2) 9-20; (B_3) 41-84; (B_4) 169-340; (B_5) 681-1364;  in total 913 of 1359 = 67.2%;  contradictions with the computation: 0
+   checks: exact vs float for N<=22: 0 mismatches in 80 cases; a=2 AK criterion vs float, N<=400: 0 mismatches; smallest |log mu(K_d)-log mu(K_1)| at a decision: 0.000444; largest (maximising d)/N in a full scan: 0.095 (scan bound 3); full scans: 178
+r=6 p=0.3: admissible N in [7,587] (581 values); all N<=400 evaluated, then 13 sample points (ratio 1.03) and bisection
+   covered N: 16-26, 53-98, 176-343
+   covered: 225 of 581 = 38.7%   (with a<=r-1 only: 225 = 38.7%);  first uncovered N: 7; N=587 covered: False
+   evaluated N at which a works:  a=3: [16,26];  a=4: [53,98];  a=5: [176,343]
+   provably uncovered (Proposition 1.14): (A) 7-15; (B_2) 8-15; (B_3) 30-52; (B_4) 104-175; (B_5) 351-587;  in total 341 of 581 = 58.7%;  contradictions with the computation: 0
+   checks: exact vs float for N<=22: 0 mismatches in 80 cases; a=2 AK criterion vs float, N<=400: 0 mismatches; smallest |log mu(K_d)-log mu(K_1)| at a decision: 0.000695; largest (maximising d)/N in a full scan: 0.125 (scan bound 3); full scans: 232
+r=6 p=0.35: admissible N in [7,292] (286 values); all N<=292 evaluated
+   covered N: 13-19, 36-64, 102-195
+   covered: 130 of 286 = 45.5%   (with a<=r-1 only: 130 = 45.5%);  first uncovered N: 7; N=292 covered: False
+   evaluated N at which a works:  a=3: [13,19];  a=4: [36,64];  a=5: [102,195]
+   provably uncovered (Proposition 1.14): (A) 7-12; (B_2) 7-12; (B_3) 24-35; (B_4) 70-101; (B_5) 204-292;  in total 139 of 286 = 48.6%;  contradictions with the computation: 0
+   checks: exact vs float for N<=22: 0 mismatches in 80 cases; a=2 AK criterion vs float, N<=292: 0 mismatches; smallest |log mu(K_d)-log mu(K_1)| at a decision: 0.000387; largest (maximising d)/N in a full scan: 0.154 (scan bound 3); full scans: 137
+r=6 p=0.385: admissible N in [7,191] (185 values); all N<=191 evaluated
+   covered N: 11-15, 28-49, 74-138
+   covered: 92 of 185 = 49.7%   (with a<=r-1 only: 92 = 49.7%);  first uncovered N: 7; N=191 covered: False
+   evaluated N at which a works:  a=3: [11,15];  a=4: [28,49];  a=5: [74,138]
+   provably uncovered (Proposition 1.14): (A) 7-10; (B_2) 7-10; (B_3) 20-27; (B_4) 55-73; (B_5) 147-191;  in total 76 of 185 = 41.1%;  contradictions with the computation: 0
+   checks: exact vs float for N<=22: 0 mismatches in 80 cases; a=2 AK criterion vs float, N<=191: 0 mismatches; smallest |log mu(K_d)-log mu(K_1)| at a decision: 0.00162; largest (maximising d)/N in a full scan: 0.182 (scan bound 3); full scans: 97
+r=6 p=0.45: admissible N in [7,97] (91 values); all N<=97 evaluated
+   covered N: 9-11, 20-31, 44-78
+   covered: 50 of 91 = 54.9%   (with a<=r-1 only: 50 = 54.9%);  first uncovered N: 7; N=97 covered: False
+   evaluated N at which a works:  a=3: [9,11];  a=4: [20,31];  a=5: [44,78]
+   provably uncovered (Proposition 1.14): (A) 7-8; (B_2) 7-8; (B_3) 16-19; (B_4) 38-43; (B_5) 87-97;  in total 23 of 91 = 25.3%;  contradictions with the computation: 0
+   checks: exact vs float for N<=22: 0 mismatches in 80 cases; a=2 AK criterion vs float, N<=97: 0 mismatches; smallest |log mu(K_d)-log mu(K_1)| at a decision: 0.0046; largest (maximising d)/N in a full scan: 0.222 (scan bound 3); full scans: 56
+r=6 p=0.5: admissible N in [7,63] (57 values); all N<=63 evaluated
+   covered N: 7-9, 15-23, 31-53, 63
+   covered: 36 of 57 = 63.2%   (with a<=r-1 only: 35 = 61.4%);  first uncovered N: 10; N=63 covered: True
+   evaluated N at which a works:  a=3: [7,9];  a=4: [15,23];  a=5: [31,53];  a=6: [63,63]
+   provably uncovered (Proposition 1.14): (A) none; (B_3) 14-14; (B_4) 30-30; (B_5) 62-62;  in total 3 of 57 = 5.3%;  contradictions with the computation: 0
+   checks: exact vs float for N<=22: 0 mismatches in 64 cases; a=2 AK criterion vs float, N<=63: 0 mismatches; smallest |log mu(K_d)-log mu(K_1)| at a decision: 0.00623; largest (maximising d)/N in a full scan: 0.286 (scan bound 3); full scans: 47
+r=7 p=0.25: admissible N in [8,5461] (5454 values); all N<=400 evaluated, then 89 sample points (ratio 1.03) and bisection
+   covered N: 21-37, 85-163, 341-673, 1365-2719, 5461
+   covered: 1785 of 5454 = 32.7%   (with a<=r-1 only: 1784 = 32.7%);  first uncovered N: 8; N=5461 covered: True
+   evaluated N at which a works:  a=3: [21,37];  a=4: [85,163];  a=5: [341,673];  a=6: [1365,2719];  a=7: [5461,5461]
+   provably uncovered (Proposition 1.14): (A) 8-20; (B_2) 9-20; (B_3) 41-84; (B_4) 169-340; (B_5) 681-1364; (B_6) 2729-5460;  in total 3645 of 5454 = 66.8%;  contradictions with the computation: 0
+   checks: exact vs float for N<=22: 0 mismatches in 90 cases; a=2 AK criterion vs float, N<=400: 0 mismatches; smallest |log mu(K_d)-log mu(K_1)| at a decision: 0.000118; largest (maximising d)/N in a full scan: 0.095 (scan bound 3); full scans: 209
+r=7 p=0.3: admissible N in [8,1959] (1952 values); all N<=400 evaluated, then 54 sample points (ratio 1.03) and bisection
+   covered N: 16-26, 53-98, 176-343, 588-1164
+   covered: 802 of 1952 = 41.1%   (with a<=r-1 only: 802 = 41.1%);  first uncovered N: 8; N=1959 covered: False
+   evaluated N at which a works:  a=3: [16,26];  a=4: [53,98];  a=5: [176,343];  a=6: [588,1164]
+   provably uncovered (Proposition 1.14): (A) 8-15; (B_2) 8-15; (B_3) 30-52; (B_4) 104-175; (B_5) 351-587; (B_6) 1174-1959;  in total 1126 of 1952 = 57.7%;  contradictions with the computation: 0
+   checks: exact vs float for N<=22: 0 mismatches in 90 cases; a=2 AK criterion vs float, N<=400: 0 mismatches; smallest |log mu(K_d)-log mu(K_1)| at a decision: 0.000276; largest (maximising d)/N in a full scan: 0.125 (scan bound 3); full scans: 261
+r=7 p=0.35: admissible N in [8,836] (829 values); all N<=400 evaluated, then 25 sample points (ratio 1.03) and bisection
+   covered N: 13-19, 36-64, 102-195, 293-574
+   covered: 412 of 829 = 49.7%   (with a<=r-1 only: 412 = 49.7%);  first uncovered N: 8; N=836 covered: False
+   evaluated N at which a works:  a=3: [13,19];  a=4: [36,64];  a=5: [102,195];  a=6: [293,574]
+   provably uncovered (Proposition 1.14): (A) 8-12; (B_2) 8-12; (B_3) 24-35; (B_4) 70-101; (B_5) 204-292; (B_6) 584-836;  in total 391 of 829 = 47.2%;  contradictions with the computation: 0
+   checks: exact vs float for N<=22: 0 mismatches in 90 cases; a=2 AK criterion vs float, N<=400: 0 mismatches; smallest |log mu(K_d)-log mu(K_1)| at a decision: 0.000387; largest (maximising d)/N in a full scan: 0.154 (scan bound 3); full scans: 258
+r=7 p=0.385: admissible N in [8,498] (491 values); all N<=400 evaluated, then 8 sample points (ratio 1.03) and bisection
+   covered N: 11-15, 28-49, 74-138, 192-372
+   covered: 273 of 491 = 55.6%   (with a<=r-1 only: 273 = 55.6%);  first uncovered N: 8; N=498 covered: False
+   evaluated N at which a works:  a=3: [11,15];  a=4: [28,49];  a=5: [74,138];  a=6: [192,372]
+   provably uncovered (Proposition 1.14): (A) 8-10; (B_2) 8-10; (B_3) 20-27; (B_4) 55-73; (B_5) 147-191; (B_6) 383-498;  in total 191 of 491 = 38.9%;  contradictions with the computation: 0
+   checks: exact vs float for N<=22: 0 mismatches in 90 cases; a=2 AK criterion vs float, N<=400: 0 mismatches; smallest |log mu(K_d)-log mu(K_1)| at a decision: 0.000647; largest (maximising d)/N in a full scan: 0.182 (scan bound 3); full scans: 278
+r=7 p=0.45: admissible N in [8,218] (211 values); all N<=218 evaluated
+   covered N: 9-11, 20-31, 44-78, 98-185
+   covered: 138 of 211 = 65.4%   (with a<=r-1 only: 138 = 65.4%);  first uncovered N: 8; N=218 covered: False
+   evaluated N at which a works:  a=3: [9,11];  a=4: [20,31];  a=5: [44,78];  a=6: [98,185]
+   provably uncovered (Proposition 1.14): (A) 8; (B_2) 8-8; (B_3) 16-19; (B_4) 38-43; (B_5) 87-97; (B_6) 196-218;  in total 45 of 211 = 21.3%;  contradictions with the computation: 0
+   checks: exact vs float for N<=22: 0 mismatches in 90 cases; a=2 AK criterion vs float, N<=218: 0 mismatches; smallest |log mu(K_d)-log mu(K_1)| at a decision: 0.000382; largest (maximising d)/N in a full scan: 0.222 (scan bound 3); full scans: 144
+r=7 p=0.5: admissible N in [8,127] (120 values); all N<=127 evaluated
+   covered N: 8-9, 15-23, 31-53, 63-115, 127
+   covered: 88 of 120 = 73.3%   (with a<=r-1 only: 87 = 72.5%);  first uncovered N: 10; N=127 covered: True
+   evaluated N at which a works:  a=3: [8,9];  a=4: [15,23];  a=5: [31,53];  a=6: [63,115];  a=7: [127,127]
+   provably uncovered (Proposition 1.14): (A) none; (B_3) 14-14; (B_4) 30-30; (B_5) 62-62; (B_6) 126-126;  in total 4 of 120 = 3.3%;  contradictions with the computation: 0
+   checks: exact vs float for N<=22: 0 mismatches in 75 cases; a=2 AK criterion vs float, N<=127: 0 mismatches; smallest |log mu(K_d)-log mu(K_1)| at a decision: 0.00213; largest (maximising d)/N in a full scan: 0.250 (scan bound 3); full scans: 98
+r=8 p=0.25: admissible N in [9,21845] (21837 values); all N<=400 evaluated, then 136 sample points (ratio 1.03) and bisection
+   covered N: 21-37, 85-163, 341-673, 1365-2719, 5461-10909, 21845
+   covered: 7234 of 21837 = 33.1%   (with a<=r-1 only: 7233 = 33.1%);  first uncovered N: 9; N=21845 covered: True
+   evaluated N at which a works:  a=3: [21,37];  a=4: [85,163];  a=5: [341,673];  a=6: [1365,2719];  a=7: [5461,10909];  a=8: [21845,21845]
+   provably uncovered (Proposition 1.14): (A) 9-20; (B_2) 9-20; (B_3) 41-84; (B_4) 169-340; (B_5) 681-1364; (B_6) 2729-5460; (B_7) 10921-21844;  in total 14568 of 21837 = 66.7%;  contradictions with the computation: 0
+   checks: exact vs float for N<=22: 0 mismatches in 98 cases; a=2 AK criterion vs float, N<=400: 0 mismatches; smallest |log mu(K_d)-log mu(K_1)| at a decision: 3.02e-05; largest (maximising d)/N in a full scan: 0.095 (scan bound 3); full scans: 242
+r=8 p=0.3: admissible N in [9,6531] (6523 values); all N<=400 evaluated, then 95 sample points (ratio 1.03) and bisection
+   covered N: 16-26, 53-98, 176-343, 588-1164, 1960-3905
+   covered: 2748 of 6523 = 42.1%   (with a<=r-1 only: 2748 = 42.1%);  first uncovered N: 9; N=6531 covered: False
+   evaluated N at which a works:  a=3: [16,26];  a=4: [53,98];  a=5: [176,343];  a=6: [588,1164];  a=7: [1960,3905]
+   provably uncovered (Proposition 1.14): (A) 9-15; (B_2) 9-15; (B_3) 30-52; (B_4) 104-175; (B_5) 351-587; (B_6) 1174-1959; (B_7) 3918-6531;  in total 3739 of 6523 = 57.3%;  contradictions with the computation: 0
+   checks: exact vs float for N<=22: 0 mismatches in 98 cases; a=2 AK criterion vs float, N<=400: 0 mismatches; smallest |log mu(K_d)-log mu(K_1)| at a decision: 4.5e-05; largest (maximising d)/N in a full scan: 0.125 (scan bound 3); full scans: 290
+r=8 p=0.35: admissible N in [9,2390] (2382 values); all N<=400 evaluated, then 61 sample points (ratio 1.03) and bisection
+   covered N: 13-19, 36-64, 102-195, 293-574, 837-1660
+   covered: 1236 of 2382 = 51.9%   (with a<=r-1 only: 1236 = 51.9%);  first uncovered N: 9; N=2390 covered: False
+   evaluated N at which a works:  a=3: [13,19];  a=4: [36,64];  a=5: [102,195];  a=6: [293,574];  a=7: [837,1660]
+   provably uncovered (Proposition 1.14): (A) 9-12; (B_2) 9-12; (B_3) 24-35; (B_4) 70-101; (B_5) 204-292; (B_6) 584-836; (B_7) 1672-2390;  in total 1109 of 2382 = 46.6%;  contradictions with the computation: 0
+   checks: exact vs float for N<=22: 0 mismatches in 98 cases; a=2 AK criterion vs float, N<=400: 0 mismatches; smallest |log mu(K_d)-log mu(K_1)| at a decision: 0.000152; largest (maximising d)/N in a full scan: 0.154 (scan bound 3); full scans: 285
+r=8 p=0.385: admissible N in [9,1296] (1288 values); all N<=400 evaluated, then 40 sample points (ratio 1.03) and bisection
+   covered N: 11-15, 28-49, 74-138, 192-372, 499-984
+   covered: 759 of 1288 = 58.9%   (with a<=r-1 only: 759 = 58.9%);  first uncovered N: 9; N=1296 covered: False
+   evaluated N at which a works:  a=3: [11,15];  a=4: [28,49];  a=5: [74,138];  a=6: [192,372];  a=7: [499,984]
+   provably uncovered (Proposition 1.14): (A) 9-10; (B_2) 9-10; (B_3) 20-27; (B_4) 55-73; (B_5) 147-191; (B_6) 383-498; (B_7) 997-1296;  in total 490 of 1288 = 38.0%;  contradictions with the computation: 0
+   checks: exact vs float for N<=22: 0 mismatches in 98 cases; a=2 AK criterion vs float, N<=400: 0 mismatches; smallest |log mu(K_d)-log mu(K_1)| at a decision: 7.22e-05; largest (maximising d)/N in a full scan: 0.182 (scan bound 3); full scans: 306
+r=8 p=0.45: admissible N in [9,485] (477 values); all N<=400 evaluated, then 7 sample points (ratio 1.03) and bisection
+   covered N: 9-11, 20-31, 44-78, 98-185, 219-423
+   covered: 343 of 477 = 71.9%   (with a<=r-1 only: 343 = 71.9%);  first uncovered N: 12; N=485 covered: False
+   evaluated N at which a works:  a=3: [9,11];  a=4: [20,31];  a=5: [44,78];  a=6: [98,185];  a=7: [219,423]
+   provably uncovered (Proposition 1.14): (A) none; (B_3) 16-19; (B_4) 38-43; (B_5) 87-97; (B_6) 196-218; (B_7) 436-485;  in total 94 of 477 = 19.7%;  contradictions with the computation: 0
+   checks: exact vs float for N<=22: 0 mismatches in 98 cases; a=2 AK criterion vs float, N<=400: 0 mismatches; smallest |log mu(K_d)-log mu(K_1)| at a decision: 7.14e-06; largest (maximising d)/N in a full scan: 0.222 (scan bound 3); full scans: 331
+r=8 p=0.5: admissible N in [9,255] (247 values); all N<=255 evaluated
+   covered N: 9, 15-23, 31-53, 63-115, 127-241, 255
+   covered: 202 of 247 = 81.8%   (with a<=r-1 only: 201 = 81.4%);  first uncovered N: 10; N=255 covered: True
+   evaluated N at which a works:  a=3: [9,9];  a=4: [15,23];  a=5: [31,53];  a=6: [63,115];  a=7: [127,241];  a=8: [255,255]
+   provably uncovered (Proposition 1.14): (A) none; (B_3) 14-14; (B_4) 30-30; (B_5) 62-62; (B_6) 126-126; (B_7) 254-254;  in total 5 of 247 = 2.0%;  contradictions with the computation: 0
+   checks: exact vs float for N<=22: 0 mismatches in 84 cases; a=2 AK criterion vs float, N<=255: 0 mismatches; smallest |log mu(K_d)-log mu(K_1)| at a decision: 0.000707; largest (maximising d)/N in a full scan: 0.222 (scan bound 3); full scans: 211
+r=9 p=0.25: admissible N in [10,87381] (87372 values); all N<=400 evaluated, then 183 sample points (ratio 1.03) and bisection
+   covered N: 21-37, 85-163, 341-673, 1365-2719, 5461-10909, 21845-43675, 87381
+   covered: 29065 of 87372 = 33.3%   (with a<=r-1 only: 29064 = 33.3%);  first uncovered N: 10; N=87381 covered: True
+   evaluated N at which a works:  a=3: [21,37];  a=4: [85,163];  a=5: [341,673];  a=6: [1365,2719];  a=7: [5461,10909];  a=8: [21845,43675];  a=9: [87381,87381]
+   provably uncovered (Proposition 1.14): (A) 10-20; (B_2) 10-20; (B_3) 41-84; (B_4) 169-340; (B_5) 681-1364; (B_6) 2729-5460; (B_7) 10921-21844; (B_8) 43689-87380;  in total 58259 of 87372 = 66.7%;  contradictions with the computation: 0
+   checks: exact vs float for N<=22: 0 mismatches in 104 cases; a=2 AK criterion vs float, N<=400: 0 mismatches; smallest |log mu(K_d)-log mu(K_1)| at a decision: 7.6e-06; largest (maximising d)/N in a full scan: 0.095 (scan bound 3); full scans: 275
+r=9 p=0.3: admissible N in [10,21773] (21764 values); all N<=400 evaluated, then 136 sample points (ratio 1.03) and bisection
+   covered N: 16-26, 53-98, 176-343, 588-1164, 1960-3905, 6532-13048
+   covered: 9265 of 21764 = 42.6%   (with a<=r-1 only: 9265 = 42.6%);  first uncovered N: 10; N=21773 covered: False
+   evaluated N at which a works:  a=3: [16,26];  a=4: [53,98];  a=5: [176,343];  a=6: [588,1164];  a=7: [1960,3905];  a=8: [6532,13048]
+   provably uncovered (Proposition 1.14): (A) 10-15; (B_2) 10-15; (B_3) 30-52; (B_4) 104-175; (B_5) 351-587; (B_6) 1174-1959; (B_7) 3918-6531; (B_8) 13063-21773;  in total 12449 of 21764 = 57.2%;  contradictions with the computation: 0
+   checks: exact vs float for N<=22: 0 mismatches in 104 cases; a=2 AK criterion vs float, N<=400: 0 mismatches; smallest |log mu(K_d)-log mu(K_1)| at a decision: 1.7e-05; largest (maximising d)/N in a full scan: 0.125 (scan bound 3); full scans: 320
+r=9 p=0.35: admissible N in [10,6831] (6822 values); all N<=400 evaluated, then 97 sample points (ratio 1.03) and bisection
+   covered N: 13-19, 36-64, 102-195, 293-574, 837-1660, 2391-4766
+   covered: 3612 of 6822 = 52.9%   (with a<=r-1 only: 3612 = 52.9%);  first uncovered N: 10; N=6831 covered: False
+   evaluated N at which a works:  a=3: [13,19];  a=4: [36,64];  a=5: [102,195];  a=6: [293,574];  a=7: [837,1660];  a=8: [2391,4766]
+   provably uncovered (Proposition 1.14): (A) 10-12; (B_2) 10-12; (B_3) 24-35; (B_4) 70-101; (B_5) 204-292; (B_6) 584-836; (B_7) 1672-2390; (B_8) 4781-6831;  in total 3159 of 6822 = 46.3%;  contradictions with the computation: 0
+   checks: exact vs float for N<=22: 0 mismatches in 104 cases; a=2 AK criterion vs float, N<=400: 0 mismatches; smallest |log mu(K_d)-log mu(K_1)| at a decision: 4.43e-05; largest (maximising d)/N in a full scan: 0.154 (scan bound 3); full scans: 314
+r=9 p=0.385: admissible N in [10,3367] (3358 values); all N<=400 evaluated, then 73 sample points (ratio 1.03) and bisection
+   covered N: 11-15, 28-49, 74-138, 192-372, 499-984, 1297-2578
+   covered: 2041 of 3358 = 60.8%   (with a<=r-1 only: 2041 = 60.8%);  first uncovered N: 10; N=3367 covered: False
+   evaluated N at which a works:  a=3: [11,15];  a=4: [28,49];  a=5: [74,138];  a=6: [192,372];  a=7: [499,984];  a=8: [1297,2578]
+   provably uncovered (Proposition 1.14): (A) 10; (B_2) 10-10; (B_3) 20-27; (B_4) 55-73; (B_5) 147-191; (B_6) 383-498; (B_7) 997-1296; (B_8) 2592-3367;  in total 1265 of 3358 = 37.7%;  contradictions with the computation: 0
+   checks: exact vs float for N<=22: 0 mismatches in 104 cases; a=2 AK criterion vs float, N<=400: 0 mismatches; smallest |log mu(K_d)-log mu(K_1)| at a decision: 4.31e-05; largest (maximising d)/N in a full scan: 0.182 (scan bound 3); full scans: 334
+r=9 p=0.45: admissible N in [10,1080] (1071 values); all N<=400 evaluated, then 34 sample points (ratio 1.03) and bisection
+   covered N: 10-11, 20-31, 44-78, 98-185, 219-423, 486-957
+   covered: 814 of 1071 = 76.0%   (with a<=r-1 only: 814 = 76.0%);  first uncovered N: 12; N=1080 covered: False
+   evaluated N at which a works:  a=3: [10,11];  a=4: [20,31];  a=5: [44,78];  a=6: [98,185];  a=7: [219,423];  a=8: [486,957]
+   provably uncovered (Proposition 1.14): (A) none; (B_3) 16-19; (B_4) 38-43; (B_5) 87-97; (B_6) 196-218; (B_7) 436-485; (B_8) 972-1080;  in total 203 of 1071 = 19.0%;  contradictions with the computation: 0
+   checks: exact vs float for N<=22: 0 mismatches in 104 cases; a=2 AK criterion vs float, N<=400: 0 mismatches; smallest |log mu(K_d)-log mu(K_1)| at a decision: 7.14e-06; largest (maximising d)/N in a full scan: 0.200 (scan bound 3); full scans: 355
+r=9 p=0.5: admissible N in [10,511] (502 values); all N<=400 evaluated, then 9 sample points (ratio 1.03) and bisection
+   covered N: 15-23, 31-53, 63-115, 127-241, 255-495, 511
+   covered: 442 of 502 = 88.0%   (with a<=r-1 only: 441 = 87.8%);  first uncovered N: 10; N=511 covered: True
+   evaluated N at which a works:  a=4: [15,23];  a=5: [31,53];  a=6: [63,115];  a=7: [127,241];  a=8: [255,495];  a=9: [511,511]
+   provably uncovered (Proposition 1.14): (A) none; (B_3) 14-14; (B_4) 30-30; (B_5) 62-62; (B_6) 126-126; (B_7) 254-254; (B_8) 510-510;  in total 6 of 502 = 1.2%;  contradictions with the computation: 0
+   checks: exact vs float for N<=22: 0 mismatches in 91 cases; a=2 AK criterion vs float, N<=400: 0 mismatches; smallest |log mu(K_d)-log mu(K_1)| at a decision: 0.000228; largest (maximising d)/N in a full scan: 0.133 (scan bound 3); full scans: 363
+r=10 p=0.25: admissible N in [11,349525] (349515 values); all N<=400 evaluated, then 230 sample points (ratio 1.03) and bisection
+   covered N: 21-37, 85-163, 341-673, 1365-2719, 5461-10909, 21845-43675, 87381-174745, 349525
+   covered: 116430 of 349515 = 33.3%   (with a<=r-1 only: 116429 = 33.3%);  first uncovered N: 11; N=349525 covered: True
+   evaluated N at which a works:  a=3: [21,37];  a=4: [85,163];  a=5: [341,673];  a=6: [1365,2719];  a=7: [5461,10909];  a=8: [21845,43675];  a=9: [87381,174745];  a=10: [349525,349525]
+   provably uncovered (Proposition 1.14): (A) 11-20; (B_2) 11-20; (B_3) 41-84; (B_4) 169-340; (B_5) 681-1364; (B_6) 2729-5460; (B_7) 10921-21844; (B_8) 43689-87380; (B_9) 174761-349524;  in total 233022 of 349515 = 66.7%;  contradictions with the computation: 0
+   checks: exact vs float for N<=22: 0 mismatches in 108 cases; a=2 AK criterion vs float, N<=400: 0 mismatches; smallest |log mu(K_d)-log mu(K_1)| at a decision: 1.9e-06; largest (maximising d)/N in a full scan: 0.095 (scan bound 3); full scans: 308
+r=10 p=0.3: admissible N in [11,72578] (72568 values); all N<=400 evaluated, then 176 sample points (ratio 1.03) and bisection
+   covered N: 16-26, 53-98, 176-343, 588-1164, 1960-3905, 6532-13048, 21774-43529
+   covered: 31021 of 72568 = 42.7%   (with a<=r-1 only: 31021 = 42.7%);  first uncovered N: 11; N=72578 covered: False
+   evaluated N at which a works:  a=3: [16,26];  a=4: [53,98];  a=5: [176,343];  a=6: [588,1164];  a=7: [1960,3905];  a=8: [6532,13048];  a=9: [21774,43529]
+   provably uncovered (Proposition 1.14): (A) 11-15; (B_2) 11-15; (B_3) 30-52; (B_4) 104-175; (B_5) 351-587; (B_6) 1174-1959; (B_7) 3918-6531; (B_8) 13063-21773; (B_9) 43546-72578;  in total 41481 of 72568 = 57.2%;  contradictions with the computation: 0
+   checks: exact vs float for N<=22: 0 mismatches in 108 cases; a=2 AK criterion vs float, N<=400: 0 mismatches; smallest |log mu(K_d)-log mu(K_1)| at a decision: 1.41e-06; largest (maximising d)/N in a full scan: 0.125 (scan bound 3); full scans: 354
+r=10 p=0.35: admissible N in [11,19519] (19509 values); all N<=400 evaluated, then 132 sample points (ratio 1.03) and bisection
+   covered N: 13-19, 36-64, 102-195, 293-574, 837-1660, 2391-4766, 6832-13646
+   covered: 10427 of 19509 = 53.4%   (with a<=r-1 only: 10427 = 53.4%);  first uncovered N: 11; N=19519 covered: False
+   evaluated N at which a works:  a=3: [13,19];  a=4: [36,64];  a=5: [102,195];  a=6: [293,574];  a=7: [837,1660];  a=8: [2391,4766];  a=9: [6832,13646]
+   provably uncovered (Proposition 1.14): (A) 11-12; (B_2) 11-12; (B_3) 24-35; (B_4) 70-101; (B_5) 204-292; (B_6) 584-836; (B_7) 1672-2390; (B_8) 4781-6831; (B_9) 13662-19519;  in total 9016 of 19509 = 46.2%;  contradictions with the computation: 0
+   checks: exact vs float for N<=22: 0 mismatches in 108 cases; a=2 AK criterion vs float, N<=400: 0 mismatches; smallest |log mu(K_d)-log mu(K_1)| at a decision: 2.06e-05; largest (maximising d)/N in a full scan: 0.154 (scan bound 3); full scans: 348
+r=10 p=0.385: admissible N in [11,8748] (8738 values); all N<=400 evaluated, then 105 sample points (ratio 1.03) and bisection
+   covered N: 11-15, 28-49, 74-138, 192-372, 499-984, 1297-2578, 3368-6719
+   covered: 5393 of 8738 = 61.7%   (with a<=r-1 only: 5393 = 61.7%);  first uncovered N: 16; N=8748 covered: False
+   evaluated N at which a works:  a=3: [11,15];  a=4: [28,49];  a=5: [74,138];  a=6: [192,372];  a=7: [499,984];  a=8: [1297,2578];  a=9: [3368,6719]
+   provably uncovered (Proposition 1.14): (A) none; (B_3) 20-27; (B_4) 55-73; (B_5) 147-191; (B_6) 383-498; (B_7) 997-1296; (B_8) 2592-3367; (B_9) 6736-8748;  in total 3277 of 8738 = 37.5%;  contradictions with the computation: 0
+   checks: exact vs float for N<=22: 0 mismatches in 108 cases; a=2 AK criterion vs float, N<=400: 0 mismatches; smallest |log mu(K_d)-log mu(K_1)| at a decision: 4.31e-05; largest (maximising d)/N in a full scan: 0.182 (scan bound 3); full scans: 367
+r=10 p=0.45: admissible N in [11,2402] (2392 values); all N<=400 evaluated, then 61 sample points (ratio 1.03) and bisection
+   covered N: 11, 20-31, 44-78, 98-185, 219-423, 486-957, 1081-2144
+   covered: 1877 of 2392 = 78.5%   (with a<=r-1 only: 1877 = 78.5%);  first uncovered N: 12; N=2402 covered: False
+   evaluated N at which a works:  a=3: [11,11];  a=4: [20,31];  a=5: [44,78];  a=6: [98,185];  a=7: [219,423];  a=8: [486,957];  a=9: [1081,2144]
+   provably uncovered (Proposition 1.14): (A) none; (B_3) 16-19; (B_4) 38-43; (B_5) 87-97; (B_6) 196-218; (B_7) 436-485; (B_8) 972-1080; (B_9) 2161-2402;  in total 445 of 2392 = 18.6%;  contradictions with the computation: 0
+   checks: exact vs float for N<=22: 0 mismatches in 108 cases; a=2 AK criterion vs float, N<=400: 0 mismatches; smallest |log mu(K_d)-log mu(K_1)| at a decision: 7.14e-06; largest (maximising d)/N in a full scan: 0.182 (scan bound 3); full scans: 382
+r=10 p=0.5: admissible N in [11,1023] (1013 values); all N<=400 evaluated, then 32 sample points (ratio 1.03) and bisection
+   covered N: 15-23, 31-53, 63-115, 127-241, 255-495, 511-1005, 1023
+   covered: 937 of 1013 = 92.5%   (with a<=r-1 only: 936 = 92.4%);  first uncovered N: 11; N=1023 covered: True
+   evaluated N at which a works:  a=4: [15,23];  a=5: [31,53];  a=6: [63,115];  a=7: [127,241];  a=8: [255,495];  a=9: [511,1005];  a=10: [1023,1023]
+   provably uncovered (Proposition 1.14): (A) none; (B_3) 14-14; (B_4) 30-30; (B_5) 62-62; (B_6) 126-126; (B_7) 254-254; (B_8) 510-510; (B_9) 1022-1022;  in total 7 of 1013 = 0.7%;  contradictions with the computation: 0
+   checks: exact vs float for N<=22: 0 mismatches in 96 cases; a=2 AK criterion vs float, N<=400: 0 mismatches; smallest |log mu(K_d)-log mu(K_1)| at a decision: 7.18e-05; largest (maximising d)/N in a full scan: 0.133 (scan bound 3); full scans: 390
+
+SUMMARY (covered share of the admissible N, per cent; '-' = not in the range of Theorem 1.6)
+  r   p= 0.25  p=  0.3  p= 0.35  p=0.385  p= 0.45  p=  0.5
+  5      29.5     33.5     37.5     39.7        -        -
+  6      31.7     38.7     45.5     49.7     54.9     63.2
+  7      32.7     41.1     49.7     55.6     65.4     73.3
+  8      33.1     42.1     51.9     58.9     71.9     81.8
+  9      33.3     42.6     52.9     60.8     76.0     88.0
+  10     33.3     42.7     53.4     61.7     78.5     92.5
+

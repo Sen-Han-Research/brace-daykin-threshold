@@ -1,0 +1,42 @@
+s=0 W=3: 969 minimal sets, required sets True, 6-wise intersecting True  (2s)
+s=1 W=3: 834 minimal sets, required sets True, 6-wise intersecting True  (4s)
+s=2 W=3: 714 minimal sets, required sets True, 6-wise intersecting True  (6s)
+s=1 W=4: 3213 minimal sets, required sets True, 6-wise intersecting False  (13s)
+s=3 W=4: 2183 minimal sets, required sets True, 6-wise intersecting False  (19s)
+s=0 W=2: 171 minimal sets, required sets True, 6-wise intersecting True  (19s)
+s=4 W=4: 1791 minimal sets, required sets True, 6-wise intersecting False  (24s)
+TOTAL {'families': 4, 'instances': 1491, 'FAIL': 0, 'tight': 7, 'measure': 954, 'FAILmeasure': 0, 'maxsigma': 4, 'maxalive': 3}
+by (|Q|, sigma, a): [instances, tight]
+   (1, 1, 1) [28, 0]
+   (1, 2, 1) [28, 0]
+   (1, 2, 2) [28, 0]
+   (1, 3, 1) [28, 0]
+   (1, 3, 2) [28, 0]
+   (1, 3, 3) [28, 0]
+   (1, 4, 1) [8, 0]
+   (1, 4, 2) [8, 0]
+   (1, 4, 3) [8, 0]
+   (1, 4, 4) [8, 7]
+   (2, 0, 1) [83, 0]
+   (2, 1, 1) [83, 0]
+   (2, 1, 2) [83, 0]
+   (2, 2, 1) [83, 0]
+   (2, 2, 2) [83, 0]
+   (2, 2, 3) [83, 0]
+   (2, 3, 1) [52, 0]
+   (2, 3, 2) [52, 0]
+   (2, 3, 3) [52, 0]
+   (2, 3, 4) [52, 0]
+   (3, 0, 1) [65, 0]
+   (3, 0, 2) [65, 0]
+   (3, 1, 1) [65, 0]
+   (3, 1, 2) [65, 0]
+   (3, 1, 3) [65, 0]
+   (3, 2, 1) [65, 0]
+   (3, 2, 2) [65, 0]
+   (3, 2, 3) [65, 0]
+   (3, 2, 4) [65, 0]
+
+real	0m23.803s
+user	0m23.913s
+sys	0m0.036s

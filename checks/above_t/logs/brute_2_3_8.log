@@ -1,0 +1,19 @@
+r=2 t=3 n=8: 9494 shifted upward closed non-trivial r-wise t-intersecting families (leaves)
+p=1/20 max=0.000030000000 layers(k=0..n): 0 0 0 0 5 16 18 8 1 gens(missing sets): {1678}
+p=1/10 max=0.000460000000 layers(k=0..n): 0 0 0 0 5 16 18 8 1 gens(missing sets): {1678}
+p=3/20 max=0.002227500000 layers(k=0..n): 0 0 0 0 5 16 18 8 1 gens(missing sets): {1678}
+p=1/5 max=0.006720000000 layers(k=0..n): 0 0 0 0 5 16 18 8 1 gens(missing sets): {1678}
+p=1/4 max=0.015625000000 layers(k=0..n): 0 0 0 0 5 16 18 8 1 gens(missing sets): {1678}
+p=3/10 max=0.030780000000 layers(k=0..n): 0 0 0 0 5 16 18 8 1 gens(missing sets): {1678}
+p=1/3 max=0.045267489712 layers(k=0..n): 0 0 0 0 5 16 18 8 1 gens(missing sets): {1678}
+p=2/5 max=0.096256000000 layers(k=0..n): 0 0 0 0 0 21 28 8 1 gens(missing sets): {128}
+p=9/20 max=0.152927683594 layers(k=0..n): 0 0 0 0 0 21 28 8 1 gens(missing sets): {128}
+p=1/2 max=0.226562500000 layers(k=0..n): 0 0 0 0 0 21 28 8 1 gens(missing sets): {128}
+p=11/20 max=0.316440050781 layers(k=0..n): 0 0 0 0 0 21 28 8 1 gens(missing sets): {128}
+p=3/5 max=0.419904000000 layers(k=0..n): 0 0 0 0 0 21 28 8 1 gens(missing sets): {128}
+p=13/20 max=0.532283324219 layers(k=0..n): 0 0 0 0 0 21 28 8 1 gens(missing sets): {128}
+p=2/3 max=0.570644718793 layers(k=0..n): 0 0 0 0 0 21 28 8 1 gens(missing sets): {128}
+p=7/10 max=0.647069500000 layers(k=0..n): 0 0 0 0 0 21 28 8 1 gens(missing sets): {128}
+p=3/4 max=0.756408691406 layers(k=0..n): 0 0 0 0 0 21 28 8 1 gens(missing sets): {128}
+p=4/5 max=0.851968000000 layers(k=0..n): 0 0 0 0 0 21 28 8 1 gens(missing sets): {128}
+p=9/10 max=0.974308500000 layers(k=0..n): 0 0 0 0 0 21 28 8 1 gens(missing sets): {128}

@@ -1,0 +1,39 @@
+== 2. unimodality of d -> mu_p(K_d(r,t)), p<(r-1)/r: exceptions to [K1>=K2 => argmax=1] and to [K1<=K0 => argmax=1]
+  non-unimodal: 3 0.38 800 138
+  K1<=K0 but best d= 138 3 0.38 800
+  non-unimodal: 3 0.53 1600 300
+  K1<=K0 but best d= 300 3 0.53 1600
+  non-unimodal: 3 0.56 1600 300
+  K1<=K0 but best d= 300 3 0.56 1600
+  non-unimodal: 3 0.59 1600 300
+  K1<=K0 but best d= 300 3 0.59 1600
+  non-unimodal: 3 0.62 1600 300
+  K1<=K0 but best d= 300 3 0.62 1600
+  non-unimodal: 4 0.59 1600 300
+  K1<=K0 but best d= 300 4 0.59 1600
+  non-unimodal: 4 0.62 1600 300
+  K1<=K0 but best d= 300 4 0.62 1600
+  non-unimodal: 5 0.59 1600 152
+  K1<=K0 but best d= 152 5 0.59 1600
+  non-unimodal: 5 0.62 1600 202
+  K1<=K0 but best d= 202 5 0.62 1600
+  non-unimodal: 6 0.62 1600 93
+  K1<=K0 but best d= 93 6 0.62 1600
+  non-unimodal: 6 0.8 5000 300
+  K1<=K0 but best d= 300 6 0.8 5000
+  non-unimodal: 6 0.83 5000 300
+  K1<=K0 but best d= 300 6 0.83 5000
+  non-unimodal: 8 0.83 5000 300
+  K1<=K0 but best d= 300 8 0.83 5000
+  non-unimodal: 8 0.86 5000 300
+  K1<=K0 but best d= 300 8 0.86 5000
+  non-unimodal: 10 0.83 5000 300
+  K1<=K0 but best d= 300 10 0.83 5000
+  non-unimodal: 10 0.86 5000 300
+  K1<=K0 but best d= 300 10 0.86 5000
+  checked 13244 triples (r,p,t), exceptions: 32
+== 3. t=1: exceptions to max_{d>=2} K_d(r,1) <= max(bd_r, p^{r-v}) for p<(r-1)/r
+  checked 1662 pairs (r,p), exceptions: 0
+== 4. hybrid families T(s;v',tau,d) = {F>=[s], F-[s] in K_d(v',tau)} u {miss one point of [s], contain the support}
+   valid iff for all k=0..r: max(s-k,0) + (tau+v'd if k==r else max(tau+v'd-(r-k)d,0)) >= t ; exceptions to mu <= max(tok, max_d K_d):
+  checked 1902591 valid hybrid families, exceptions: 0, max ratio mu/conj = 1.000000

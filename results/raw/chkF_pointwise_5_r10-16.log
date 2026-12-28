@@ -1,0 +1,8 @@
+r=10: no admissible q in [C/r,0.5)
+r=11 q in [0.45455,0.50000): 6191 (q,D,E) triples; (*) fails but TW holds: 0; neither: 0; largest val among (*)-passes: -0.47963 at (q,D,E)=(0.45454545454545453, 3, 3)
+r=12 q in [0.41667,0.50000): 7248 (q,D,E) triples; (*) fails but TW holds: 0; neither: 0; largest val among (*)-passes: -0.77635 at (q,D,E)=(0.4166666666666667, 3, 3)
+r=13 q in [0.38462,0.50000): 8305 (q,D,E) triples; (*) fails but TW holds: 0; neither: 0; largest val among (*)-passes: -0.84833 at (q,D,E)=(0.38461538461538464, 3, 3)
+r=14 q in [0.35714,0.50000): 9513 (q,D,E) triples; (*) fails but TW holds: 0; neither: 0; largest val among (*)-passes: -0.77854 at (q,D,E)=(0.35714285714285715, 3, 3)
+r=15 q in [0.33333,0.50000): 10721 (q,D,E) triples; (*) fails but TW holds: 0; neither: 0; largest val among (*)-passes: -0.43574 at (q,D,E)=(0.3333333333333333, 4, 4)
+r=16 q in [0.31250,0.50000): 12080 (q,D,E) triples; (*) fails but TW holds: 0; neither: 0; largest val among (*)-passes: -0.76832 at (q,D,E)=(0.3125, 4, 4)
+SUMMARY C=5: ALL OK

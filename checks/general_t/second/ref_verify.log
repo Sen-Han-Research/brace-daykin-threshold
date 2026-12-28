@@ -1,0 +1,16 @@
+r=6 p in [1/5,1/2] M=1000 allN=0: ALL NEGATIVE  (2000 (interval,N) evaluations)
+   max certified B_1 = -0.23068 at p in [0.456800,0.457100], N=8
+   max certified B_2 = -2.25882 at p in [0.499700,0.500000], N=8
+   max certified B_3 = -3.15763 at p in [0.499700,0.500000], N=8
+
+real	0m8.658s
+user	0m8.650s
+sys	0m0.004s
+r=5 p in [1/5,77/200] M=3000 allN=0: ALL NEGATIVE  (6000 (interval,N) evaluations)
+   max certified B_1 = -0.07905 at p in [0.384938,0.385000], N=7
+   max certified B_2 = -0.21296 at p in [0.384938,0.385000], N=73
+   max certified B_3 = -2.90752 at p in [0.384938,0.385000], N=7
+
+real	0m26.976s
+user	0m26.921s
+sys	0m0.008s

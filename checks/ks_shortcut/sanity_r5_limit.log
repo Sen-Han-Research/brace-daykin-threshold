@@ -1,0 +1,6 @@
+r=5 p=0.3850: max over admissible N of (Br1,Br2,Br3) = -0.0796, -0.2133, -2.9078
+r=5 p=0.5000: max over admissible N of (Br1,Br2,Br3) = 0.1482, 23.1802, 5.2278
+r=5: first grid p (step 0.0005, from 0.38) with max_N Br_k >= 0: case1 (np.float64(0.403),), case2 (np.float64(0.3855),), case3 (np.float64(0.4395),)
+r=6 p=0.3850: max over admissible N of (Br1,Br2,Br3) = -0.5736, -3.8438, -4.1866
+r=6 p=0.5000: max over admissible N of (Br1,Br2,Br3) = -0.2938, -2.2613, -3.1601
+r=6: first grid p (step 0.0005, from 0.38) with max_N Br_k >= 0: case1 None, case2 None, case3 None

@@ -1,0 +1,11 @@
+(r,s)=(3,4) n=7: 1080 shifted non-trivial r-wise intersecting families (0s)
+    piece (P-1-nx)/x^2 coefficients: [10, 10, 5]   switch at p = 0.19258
+    piece (P-1-nx)/x^2 coefficients: [15, 13, 4]   switch at p = 0.70929
+    piece (P-1-nx)/x^2 coefficients: [21, 0, 0]
+(r,s)=(4,4) n=8: 2104 shifted non-trivial r-wise intersecting families (1s)
+    piece (P-1-nx)/x^2 coefficients: [18, 16, 5]   switch at p = 0.84916
+    piece (P-1-nx)/x^2 coefficients: [21, 0, 0]
+(r,s)=(3,5) n=8: 78592 shifted non-trivial r-wise intersecting families (9s)
+    piece (P-1-nx)/x^2 coefficients: [15, 20, 15, 6]   switch at p = 0.26033
+    piece (P-1-nx)/x^2 coefficients: [22, 28, 17, 4]   switch at p = 0.70929
+    piece (P-1-nx)/x^2 coefficients: [28, 21, 0, 0]

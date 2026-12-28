@@ -1,0 +1,12 @@
+== noAKd2 r4
+FAIL at 48641/100000 49203/100000
+== noAKd2 r5
+FAIL at 23641/50000 24401/50000
+== noAKd2 r6
+r=6 N=7 intervals=22 leaves=114 covered up to 1/2 COMPLETE
+== noAK r4
+FAIL at 48641/100000 49203/100000
+== noAK r5
+FAIL at 23641/50000 24401/50000
+== noAK r6
+r=6 N=7 intervals=22 leaves=114 covered up to 1/2 COMPLETE

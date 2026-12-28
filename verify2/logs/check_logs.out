@@ -1,0 +1,2 @@
+C=5: tiles [0.0003,0.5) ; q-intervals=978 ; boxes=80382 ; r0 in [11,16502] ; least margin=0.362763 ; least margin/E1=0.181382 : CONTIGUOUS, ALL VERIFIED
+C=4.875: tiles [0.00055,0.4875) ; q-intervals=1142 ; boxes=87721 ; r0 in [11,8776] ; least margin=0.206455 ; least margin/E1=0.057999 : CONTIGUOUS, ALL VERIFIED

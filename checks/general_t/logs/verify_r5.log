@@ -1,0 +1,8 @@
+r=5, p in [1/5,77/200], 2000 subintervals: ALL THREE CASES VERIFIED (B_k<0)
+   max of the certified upper bound for B_1: -0.07878  at (p1,p2,N)=(0.3849075, 0.385, 7)
+   max of the certified upper bound for B_2: -0.21279  at (p1,p2,N)=(0.3849075, 0.385, 73)
+   max of the certified upper bound for B_3: -2.90735  at (p1,p2,N)=(0.3849075, 0.385, 7)
+
+real	0m0.687s
+user	0m0.675s
+sys	0m0.012s

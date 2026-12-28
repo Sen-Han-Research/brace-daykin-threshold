@@ -1,0 +1,32 @@
+(H) hand proof for r>=7
+  ok   r 2^-r <= 7/128 for r>=7 (decreasing since (r+1)/(2r)<1)
+  ok   (C2) exp(1.065*7/128) <= 1.065  [so beta <= 1+1.065 gamma]
+  ok   (C2) eps <= 1.065/128 < 0.00833
+  ok   (C3) beta^6 <= exp(6 eps) < 1.0513
+  ok   (C4) (N-1) > 2^7/6 forces N >= 23
+  ok   (C6) alpha_3(1/2) <= 0.61804:  1/2+x^3/2 <= x
+  ok   (C6) alpha_4(1/2) <= 0.5437:   1/2+x^4/2 <= x
+  ok   (C6) alpha_3^3 < 0.2361, alpha_3^5 < 0.0902, alpha_4^4 < 0.0874
+  ok   (C7) phi(0.5325) < 0.3207, phi(1.065) < 0.7849
+  ok   Case 1: Low < 6*1.065*1.0513 < 6.72
+  ok   Case 1: 3N/128+1-N/2+5/2+6.72 < 0 at N=23 (slope negative): value -0.7409
+  ok   rho*a < 0.0902*3N/64 < 0.0043N
+  ok   N<=64: lambda <= 0.5325
+  ok   Cases 2,3, N<=64: bound -6.0669 at N=23, slope -0.4389
+  ok   Case 2: lambda beta^6/2 < 0.5599
+  ok   Case 2, N>=65: bound -8.9527 at N=65, slope -0.1997
+  ok   Case 3, N>=65: bound -3.6958 at N=65, slope -0.1234
+(S) hand proof for p<=1/5, r>=5
+  ok   r*(4/5)*5^(1-r) <= 4/625 for r>=5
+  ok   exp(1.007*4/625) <= 1.007
+  ok   N-1 > 3125/24 forces N >= 132
+  ok   rho < 96(N-1)/3125 < 0.03072 (N-1)
+  ok   Low (D<=4) <= 4*1.007*exp(4 eps) < 4.05
+  ok   Case D<=4: bound -58.258 at N=132, slope negative
+  ok   phi(1.007) < 0.7254
+  ok   Case D>=5: bound -21.387 at N=132, slope negative
+(P) independent exact re-check of the two consequences of the paper's inequality (phi) that are used
+  ok   C_0(rho) < 5/2 for 1 <= rho <= 7/2 (400 subintervals): max bound 2.2351
+  ok   (phi) itself: C_0 < (6-rho)/2 on 1 <= rho <= 7/2: max of C_0-(6-rho)/2 is -0.2265
+  ok   C_0(rho) < 0.68 for rho >= 7/2: C_0(7/2) <= 0.6755
+ALL OK

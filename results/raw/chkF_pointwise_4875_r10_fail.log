@@ -1,0 +1,7 @@
+   FAIL r=10 q=0.487500 D=2 E=2 val=+0.1329
+   FAIL r=10 q=0.487500 D=3 E=2 val=+0.1041
+   FAIL r=10 q=0.487500 D=3 E=3 val=+0.1867
+   FAIL r=10 q=0.488125 D=2 E=2 val=+0.1348
+   FAIL r=10 q=0.488125 D=3 E=2 val=+0.1037
+r=10 q in [0.48750,0.50000): 735 (q,D,E) triples; (*) fails but TW holds: 0; neither: 63; largest val among (*)-passes: -0.27672 at (q,D,E)=(0.499999999999, 2, 1)
+SUMMARY C=4.875: FAILURES

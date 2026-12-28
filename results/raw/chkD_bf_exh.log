@@ -1,0 +1,11 @@
+exhaustive n=4 r=3: 1 families
+exhaustive n=5 r=3: 6 families
+exhaustive n=6 r=3: 55 families
+exhaustive n=5 r=4: 1 families
+exhaustive n=6 r=4: 7 families
+exhaustive n=7 r=4: 80 families
+exhaustive n=7 r=3: 1080 families
+exhaustive n=6 r=5: 1 families
+exhaustive n=7 r=5: 8 families
+exhaustive n=8 r=5: 112 families
+DONE mode=exh seed=0 mut=none time=23s {'fam': 1351, 'inst': 400709, 'nontriv': 202008, 'viol': 0, 'cor': 2229, 'cornon': 1051, 'corviol': 0, 'ej': 6180, 'ejviol': 0, 'minslack': 9.56613989584936e-16, 'maxratio': 0.9878432588978604, 'ties': 0}

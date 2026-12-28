@@ -1,0 +1,26 @@
+n=13 r=5 t=1: families 150, instances 3236, tight 253, failures 0, measure tests 1654, measure failures 0
+n=14 r=6 t=1: families 80, instances 3049, tight 145, failures 0, measure tests 1750, measure failures 0
+n=15 r=6 t=1: families 40, instances 2050, tight 59, failures 0, measure tests 1246, measure failures 0
+n=16 r=5 t=1: families 25, instances 620, tight 4, failures 0, measure tests 320, measure failures 0
+n=15 r=5 t=2: families 40, instances 764, tight 37, failures 0, measure tests 348, measure failures 0
+n=17 r=4 t=1: families 8, instances 377, tight 21, failures 0, measure tests 248, measure failures 0
+n=16 r=6 t=2: families 10, instances 305, tight 12, failures 0, measure tests 156, measure failures 0
+TOTAL {'families': 353, 'instances': 10401, 'FAIL': 0, 'tight': 531, 'measure': 5722, 'FAILmeasure': 0, 'maxsigma': 3, 'maxalive': 4, 'frankl_seed': 51}
+by (|Q|, sigma, a): [instances, tight]
+   (1, 1, 1) [1865, 242]
+   (1, 2, 1) [474, 0]
+   (1, 2, 2) [474, 28]
+   (1, 3, 1) [184, 0]
+   (1, 3, 2) [184, 0]
+   (1, 3, 3) [184, 109]
+   (2, 0, 1) [1632, 9]
+   (2, 1, 1) [1183, 0]
+   (2, 1, 2) [1183, 21]
+   (2, 2, 1) [978, 0]
+   (2, 2, 2) [978, 0]
+   (2, 2, 3) [978, 121]
+   (3, 0, 1) [22, 0]
+   (3, 0, 2) [22, 1]
+   (3, 1, 1) [20, 0]
+   (3, 1, 2) [20, 0]
+   (3, 1, 3) [20, 0]

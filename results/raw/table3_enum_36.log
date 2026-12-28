@@ -1,0 +1,4 @@
+(r,s)=(3,6): enum7 9 5: n=9 d=5 count=57604506 profiles=75256 pareto=79   [170.6s]
+   Pareto-maximal profiles (f_2..f_6): 79 profiles (not listed)
+   (P-1-nx)/x^2 from small to large p:  21+35x+35x^2+21x^3+7x^4;  30+50x+45x^2+21x^3+4x^4;  36+49x+21x^2;  36+56x
+   switches in p:  0.291627107039, 0.709294019870, 0.750000000000   exact x: 1/3, -13/8 + sqrt(265)/8, CRootOf(3*x**4 - 10*x**2 - 15*x - 9, 1)

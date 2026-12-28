@@ -1,0 +1,4 @@
+r=6 p in [1/5,1/2] M=300 allN=1: ALL NEGATIVE  (205626 (interval,N) evaluations)
+   max certified B_1 = -0.22449 at p in [0.456000,0.457000], N=8
+   max certified B_2 = -2.25295 at p in [0.499000,0.500000], N=8
+   max certified B_3 = -3.15176 at p in [0.499000,0.500000], N=8

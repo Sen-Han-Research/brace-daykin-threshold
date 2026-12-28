@@ -1,0 +1,22 @@
+n=10 r=3 t=1 mode=gen seed=11: {'fam': 203, 'inst': 1994, 'fail': 0, 'tight': 56, 'fail_plus1': 56, 'fail_a_plus1': 380, 'inst_a_plus1': 1589, 'fail_c_plus1': 0, 'inst_c_plus1': 1994}
+   (kappa,sigma,a): [instances, tight]   {(1, 1, 1): [593, 0], (1, 2, 1): [58, 0], (1, 2, 2): [58, 26], (2, 0, 1): [269, 0], (2, 1, 1): [450, 0], (2, 1, 2): [450, 24], (3, 0, 1): [58, 0], (3, 0, 2): [58, 6]}
+n=11 r=3 t=1 mode=thr seed=12: {'fam': 196, 'inst': 117, 'fail': 0, 'tight': 2, 'fail_plus1': 2, 'fail_a_plus1': 8, 'inst_a_plus1': 829, 'fail_c_plus1': 0, 'inst_c_plus1': 117}
+   (kappa,sigma,a): [instances, tight]   {(1, 1, 1): [56, 2], (2, 0, 1): [29, 0], (2, 1, 1): [16, 0], (2, 1, 2): [16, 0]}
+n=12 r=3 t=2 mode=gen seed=13: {'fam': 146, 'inst': 3605, 'fail': 0, 'tight': 214, 'fail_plus1': 214, 'fail_a_plus1': 499, 'inst_a_plus1': 2102, 'fail_c_plus1': 449, 'inst_c_plus1': 4488}
+   (kappa,sigma,a): [instances, tight]   {(1, 1, 1): [377, 0], (1, 2, 1): [258, 0], (1, 2, 2): [258, 156], (2, 0, 1): [80, 0], (2, 1, 1): [947, 0], (2, 1, 2): [947, 58], (3, 0, 1): [369, 0], (3, 0, 2): [369, 0]}
+n=12 r=4 t=1 mode=gen seed=14: {'fam': 189, 'inst': 3676, 'fail': 0, 'tight': 186, 'fail_plus1': 186, 'fail_a_plus1': 457, 'inst_a_plus1': 2162, 'fail_c_plus1': 0, 'inst_c_plus1': 3676}
+   (kappa,sigma,a): [instances, tight]   {(1, 1, 1): [298, 0], (1, 2, 1): [512, 0], (1, 2, 2): [512, 141], (2, 0, 1): [122, 0], (2, 1, 1): [982, 0], (2, 1, 2): [982, 23], (2, 2, 1): [21, 0], (2, 2, 2): [21, 0], (2, 2, 3): [21, 0], (3, 0, 1): [71, 0], (3, 0, 2): [71, 1], (3, 1, 1): [21, 0], (3, 1, 2): [21, 0], (3, 1, 3): [21, 21]}
+n=13 r=4 t=1 mode=thr seed=15: {'fam': 148, 'inst': 174, 'fail': 0, 'tight': 3, 'fail_plus1': 3, 'fail_a_plus1': 7, 'inst_a_plus1': 794, 'fail_c_plus1': 0, 'inst_c_plus1': 174}
+   (kappa,sigma,a): [instances, tight]   {(1, 1, 1): [90, 0], (1, 2, 1): [8, 0], (1, 2, 2): [8, 3], (2, 0, 1): [40, 0], (2, 1, 1): [14, 0], (2, 1, 2): [14, 0]}
+n=13 r=4 t=2 mode=gen seed=16: {'fam': 100, 'inst': 2645, 'fail': 0, 'tight': 143, 'fail_plus1': 143, 'fail_a_plus1': 259, 'inst_a_plus1': 1465, 'fail_c_plus1': 179, 'inst_c_plus1': 3192}
+   (kappa,sigma,a): [instances, tight]   {(1, 1, 1): [103, 0], (1, 2, 1): [376, 0], (1, 2, 2): [376, 118], (2, 0, 1): [43, 0], (2, 1, 1): [772, 0], (2, 1, 2): [772, 0], (2, 2, 1): [42, 0], (2, 2, 2): [42, 0], (2, 2, 3): [42, 0], (3, 0, 1): [1, 0], (3, 0, 2): [1, 0], (3, 1, 1): [25, 0], (3, 1, 2): [25, 0], (3, 1, 3): [25, 25]}
+n=14 r=5 t=1 mode=gen seed=17: {'fam': 76, 'inst': 2220, 'fail': 0, 'tight': 163, 'fail_plus1': 163, 'fail_a_plus1': 222, 'inst_a_plus1': 1075, 'fail_c_plus1': 0, 'inst_c_plus1': 2220}
+   (kappa,sigma,a): [instances, tight]   {(1, 1, 1): [97, 0], (1, 2, 1): [262, 0], (1, 2, 2): [262, 25], (1, 3, 1): [8, 0], (1, 3, 2): [8, 0], (1, 3, 3): [8, 0], (2, 0, 1): [46, 0], (2, 1, 1): [187, 0], (2, 1, 2): [187, 0], (2, 2, 1): [343, 0], (2, 2, 2): [343, 0], (2, 2, 3): [343, 138], (3, 0, 1): [3, 0], (3, 0, 2): [3, 0], (3, 1, 1): [40, 0], (3, 1, 2): [40, 0], (3, 1, 3): [40, 0]}
+n=14 r=5 t=1 mode=thr seed=18: {'fam': 80, 'inst': 89, 'fail': 0, 'tight': 3, 'fail_plus1': 3, 'fail_a_plus1': 5, 'inst_a_plus1': 502, 'fail_c_plus1': 0, 'inst_c_plus1': 89}
+   (kappa,sigma,a): [instances, tight]   {(1, 1, 1): [67, 3], (2, 0, 1): [22, 0]}
+n=15 r=5 t=2 mode=thr seed=19: {'fam': 40, 'inst': 38, 'fail': 0, 'tight': 0, 'fail_plus1': 0, 'fail_a_plus1': 5, 'inst_a_plus1': 251, 'fail_c_plus1': 0, 'inst_c_plus1': 38}
+   (kappa,sigma,a): [instances, tight]   {(1, 1, 1): [28, 0], (2, 0, 1): [10, 0]}
+n=16 r=6 t=1 mode=thr seed=20: {'fam': 30, 'inst': 16, 'fail': 0, 'tight': 0, 'fail_plus1': 0, 'fail_a_plus1': 2, 'inst_a_plus1': 214, 'fail_c_plus1': 0, 'inst_c_plus1': 16}
+   (kappa,sigma,a): [instances, tight]   {(1, 1, 1): [12, 0], (2, 0, 1): [4, 0]}
+n=16 r=6 t=1 mode=gen seed=21: {'fam': 30, 'inst': 1321, 'fail': 0, 'tight': 37, 'fail_plus1': 37, 'fail_a_plus1': 68, 'inst_a_plus1': 548, 'fail_c_plus1': 0, 'inst_c_plus1': 1321}
+   (kappa,sigma,a): [instances, tight]   {(1, 1, 1): [15, 0], (1, 2, 1): [83, 0], (1, 2, 2): [83, 2], (1, 3, 1): [74, 0], (1, 3, 2): [74, 0], (1, 3, 3): [74, 35], (2, 0, 1): [8, 0], (2, 1, 1): [75, 0], (2, 1, 2): [75, 0], (2, 2, 1): [239, 0], (2, 2, 2): [239, 0], (2, 2, 3): [239, 0], (3, 0, 1): [5, 0], (3, 0, 2): [5, 0], (3, 1, 1): [11, 0], (3, 1, 2): [11, 0], (3, 1, 3): [11, 0]}

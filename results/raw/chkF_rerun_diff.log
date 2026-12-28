@@ -1,0 +1,7 @@
+R5_a3 == F5_a3 (identical up to timings), lines=62, 61 ok-lines, ALL VERIFIED
+R5_a2 == F5_a2 (identical up to timings), lines=62, 61 ok-lines, ALL VERIFIED
+R5_a == F5_a (identical up to timings), lines=163, 162 ok-lines, ALL VERIFIED
+R5_b == F5_b (identical up to timings), lines=233, 232 ok-lines, ALL VERIFIED
+R5_c == F5_c (identical up to timings), lines=463, 462 ok-lines, ALL VERIFIED
+R4875_c == F4875_c (identical up to timings), lines=458, 457 ok-lines, ALL VERIFIED
+Rreg2D_5_q3e-4 == reg2D_5_q3e-4 (identical up to timings), lines=2, 0 ok-lines, ALL VERIFIED

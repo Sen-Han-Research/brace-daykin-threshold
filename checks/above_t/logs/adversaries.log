@@ -1,0 +1,7 @@
+r=24: ok
+r=30: ok
+r=424: ok
+r=663: ok
+r=1100: ok
+r=3300: ok
+288 comparisons, all competitors smaller than K_1; largest ratio mu(K_d)/mu(K_1) = 0.6007 (expected about theta/2 = 0.6 at theta=1.2)

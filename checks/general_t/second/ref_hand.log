@@ -1,0 +1,21 @@
+ok   C2: exp(1.065*7/128)<1.065
+ok   eps<0.00833
+ok   C3: exp(6*0.00833)<1.0513
+ok   C4: 128/6>21 => N>=23
+ok   C6: alpha3<0.61804, alpha4<0.5437
+ok   C6: powers
+ok   rho*kQ: 0.0902*3/64<0.0043
+ok   C7: phi(0.5325)<0.3207, phi(1.065)<0.7849
+ok   Case1: 6*1.065*1.0513<6.72; 10.22-(61/128)*23<0
+ok   Case2/3 N<=64: coefficient and N>=23
+ok   Case2 N>=65
+ok   Case3 N>=65
+ok   L6: r*gamma<=4/625 (r=5; decreasing in r)
+ok   L6: exp(1.007*4/625)<1.007
+ok   L6: N>=132
+ok   L6: rho<0.03072(N-1)
+ok   L6: D<=4
+ok   L6: D>=5
+ok   (phi): C_0<(6-rho)/2 on [1,7/2]; max of C0-(6-rho)/2 = -0.2112
+ok   (phi): C_0(7/2)<0.68: 0.6756
+ALL OK

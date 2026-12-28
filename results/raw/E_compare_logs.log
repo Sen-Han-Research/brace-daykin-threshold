@@ -1,0 +1,38 @@
+E_prog1_rerun_r5_AK.log vs E_prog2_r5_AK.log: common intervals 319 (first 319, second 340), differing 0, max |value diff| 0.000000; OK: first 319 second 319
+  second program: first non-verified interval: ('1859/4000', '93/200') ; largest OK value: (-0.04762, ('1869/4000', '187/400'))
+E_prog1_rerun_r4_AK.log vs E_prog2_r4_AK.log: common intervals 231 (first 231, second 250), differing 0, max |value diff| 0.000000; OK: first 231 second 231
+  second program: first non-verified interval: ('431/1000', '54/125') ; largest OK value: (-0.04845, ('217/500', '87/200'))
+E_final_r5_KS_0385_049.log vs E_prog2_r5_KS.log: common intervals 420 (first 420, second 460), differing 0, max |value diff| 0.000000; OK: first 420 second 420
+  second program: first non-verified interval: None ; largest OK value: (-0.54546, ('1827/4000', '457/1000'))
+DIFF ('79/160', '247/500') (7, 32, -0.68874, 7, '(2, 0, 0, 0)', True) (7, 32, -0.66907, 7, '(4, 0, 0, 0)', True)
+DIFF ('247/500', '1977/4000') (7, 32, -0.68928, 7, '(2, 0, 0, 0)', True) (7, 32, -0.66828, 7, '(4, 0, 0, 0)', True)
+DIFF ('1977/4000', '989/2000') (7, 32, -0.68982, 7, '(2, 0, 0, 0)', True) (7, 32, -0.66749, 7, '(4, 0, 0, 0)', True)
+DIFF ('989/2000', '1979/4000') (7, 32, -0.69035, 7, '(2, 0, 0, 0)', True) (7, 32, -0.66669, 7, '(4, 0, 0, 0)', True)
+DIFF ('1979/4000', '99/200') (7, 32, -0.69088, 7, '(2, 0, 0, 0)', True) (7, 32, -0.66589, 7, '(4, 0, 0, 0)', True)
+DIFF ('99/200', '1981/4000') (7, 32, -0.6914, 7, '(2, 0, 0, 0)', True) (7, 32, -0.66508, 7, '(4, 0, 0, 0)', True)
+DIFF ('1981/4000', '991/2000') (7, 31, -0.69191, 7, '(2, 0, 0, 0)', True) (7, 31, -0.66427, 7, '(4, 0, 0, 0)', True)
+DIFF ('991/2000', '1983/4000') (7, 31, -0.69242, 7, '(2, 0, 0, 0)', True) (7, 31, -0.66345, 7, '(4, 0, 0, 0)', True)
+DIFF ('1983/4000', '62/125') (7, 31, -0.65856, 7, '(4, 0, 0, 0)', True) (7, 31, -0.66262, 7, '(4, 0, 0, 0)', True)
+DIFF ('62/125', '397/800') (7, 31, -0.65798, 7, '(4, 0, 0, 0)', True) (7, 31, -0.66179, 7, '(4, 0, 0, 0)', True)
+DIFF ('397/800', '993/2000') (7, 31, -0.65741, 7, '(4, 0, 0, 0)', True) (7, 31, -0.66096, 7, '(4, 0, 0, 0)', True)
+DIFF ('993/2000', '1987/4000') (7, 31, -0.65682, 7, '(4, 0, 0, 0)', True) (7, 31, -0.66012, 7, '(4, 0, 0, 0)', True)
+DIFF ('1987/4000', '497/1000') (7, 31, -0.65623, 7, '(4, 0, 0, 0)', True) (7, 31, -0.65927, 7, '(4, 0, 0, 0)', True)
+DIFF ('497/1000', '1989/4000') (7, 31, -0.65564, 7, '(4, 0, 0, 0)', True) (7, 31, -0.65842, 7, '(4, 0, 0, 0)', True)
+DIFF ('1989/4000', '199/400') (7, 31, -0.65504, 7, '(4, 0, 0, 0)', True) (7, 31, -0.65756, 7, '(4, 0, 0, 0)', True)
+DIFF ('199/400', '1991/4000') (7, 31, -0.65443, 7, '(4, 0, 0, 0)', True) (7, 31, -0.6567, 7, '(4, 0, 0, 0)', True)
+DIFF ('1991/4000', '249/500') (7, 31, -0.65381, 7, '(4, 0, 0, 0)', True) (7, 31, -0.65583, 7, '(4, 0, 0, 0)', True)
+DIFF ('249/500', '1993/4000') (7, 31, -0.6532, 7, '(4, 0, 0, 0)', True) (7, 31, -0.65496, 7, '(4, 0, 0, 0)', True)
+DIFF ('1993/4000', '997/2000') (7, 31, -0.65257, 7, '(4, 0, 0, 0)', True) (7, 31, -0.65408, 7, '(4, 0, 0, 0)', True)
+DIFF ('997/2000', '399/800') (7, 31, -0.65194, 7, '(4, 0, 0, 0)', True) (7, 31, -0.6532, 7, '(4, 0, 0, 0)', True)
+DIFF ('399/800', '499/1000') (7, 31, -0.6513, 7, '(4, 0, 0, 0)', True) (7, 31, -0.65231, 7, '(4, 0, 0, 0)', True)
+DIFF ('499/1000', '1997/4000') (7, 31, -0.65066, 7, '(4, 0, 0, 0)', True) (7, 31, -0.65141, 7, '(4, 0, 0, 0)', True)
+DIFF ('1997/4000', '999/2000') (7, 31, -0.65001, 7, '(4, 0, 0, 0)', True) (7, 31, -0.65051, 7, '(4, 0, 0, 0)', True)
+DIFF ('999/2000', '1999/4000') (7, 31, -0.64936, 7, '(4, 0, 0, 0)', True) (7, 31, -0.64961, 7, '(4, 0, 0, 0)', True)
+E_prog1_rerun_r5_KS_049_05.log vs E_prog2_r5_KS.log: common intervals 40 (first 40, second 460), differing 24, max |value diff| 0.028970; OK: first 40 second 40
+  second program: first non-verified interval: None ; largest OK value: (-0.54546, ('1827/4000', '457/1000'))
+E_prog1_rerun_r5_KS_049_05.log vs E_prog2_r5_KS_049_05_cap60.log: common intervals 40 (first 40, second 40), differing 0, max |value diff| 0.000000; OK: first 40 second 40
+  second program: first non-verified interval: None ; largest OK value: (-0.6487, ('1999/4000', '1/2'))
+E_final_r4_KS_02_033.log vs E_prog2_r4_KS.log: common intervals 130 (first 130, second 260), differing 0, max |value diff| 0.000000; OK: first 130 second 130
+  second program: first non-verified interval: ('449/1000', '9/20') ; largest OK value: (-0.00392, ('56/125', '449/1000'))
+E_prog1_rerun_r4_KS_033_0449.log vs E_prog2_r4_KS.log: common intervals 119 (first 119, second 260), differing 0, max |value diff| 0.000000; OK: first 119 second 119
+  second program: first non-verified interval: ('449/1000', '9/20') ; largest OK value: (-0.00392, ('56/125', '449/1000'))

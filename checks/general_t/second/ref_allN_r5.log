@@ -1,0 +1,4 @@
+r=5 p in [1/5,77/200] M=400 allN=1: ALL NEGATIVE  (101814 (interval,N) evaluations)
+   max certified B_1 = -0.07557 at p in [0.384537,0.385000], N=7
+   max certified B_2 = -0.21079 at p in [0.384537,0.385000], N=73
+   max certified B_3 = -2.90535 at p in [0.384537,0.385000], N=7

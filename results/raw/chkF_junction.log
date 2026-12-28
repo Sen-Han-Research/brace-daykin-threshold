@@ -1,0 +1,25 @@
+C=5 q=[0.497512,0.5) R=11 box=(1,1,1,1) prog_raw=1.375766834 mine_sel=1.375766834 diff=2.19e-10 mine_full=1.375767 OK
+C=5 q=[0.497512,0.5) R=11 box=(2,2,1,2) prog_raw=0.516526826 mine_sel=0.516526826 diff=2.33e-10 mine_full=0.516527 OK
+C=5 q=[0.497512,0.5) R=11 box=(7,7,4,7) prog_raw=9.748309236 mine_sel=9.748309236 diff=1.12e-10 mine_full=9.748309 OK
+C=5 q=[0.332164,0.333825) R=15 box=(2,2,1,2) prog_raw=1.181088655 mine_sel=1.181088655 diff=3.21e-10 mine_full=1.181089 OK
+C=5 q=[0.332164,0.333825) R=15 box=(11,11,6,11) prog_raw=12.516012313 mine_sel=12.516012313 diff=1.47e-10 mine_full=12.516012 OK
+C=5 q=[0.099,0.1) R=50 box=(5,5,3,5) prog_raw=3.701164458 mine_sel=3.701164459 diff=1.03e-09 mine_full=3.701164 OK
+C=5 q=[0.099,0.1) R=50 box=(17,17,9,17) prog_raw=8.199649983 mine_sel=8.199649985 diff=1.08e-09 mine_full=8.250321 OK
+C=5 q=[0.0099,0.01) R=500 box=(41,42,21,42) prog_raw=31.347347940 mine_sel=31.347347951 diff=1.16e-08 mine_full=31.350124 OK
+C=5 q=[0.0099,0.01) R=500 box=(150,154,75,154) prog_raw=46.674875699 mine_sel=46.674875714 diff=1.56e-08 mine_full=46.737840 OK
+C=5 q=[0.0099,0.01) R=500 box=(300,309,150,309) prog_raw=276.450770680 mine_sel=276.450770691 diff=1.11e-08 mine_full=276.529380 OK
+C=5 q=[0.00099,0.001) R=5000 box=(40,40,20,40) prog_raw=62.318565726 mine_sel=62.318565847 diff=1.21e-07 mine_full=62.318566 OK
+C=5 q=[0.00099,0.001) R=5000 box=(1000,1030,500,1030) prog_raw=122.229956140 mine_sel=122.229956575 diff=4.35e-07 mine_full=122.606225 OK
+C=5 q=[0.00099,0.001) R=5000 box=(3000,3090,1500,3090) prog_raw=2748.323254337 mine_sel=2748.323254860 diff=5.23e-07 mine_full=2749.140792 OK
+C=5 q=[0.0003,0.000303) R=16502 box=(3550,3656,1775,3656) prog_raw=366.187747631 mine_sel=366.187752007 diff=4.38e-06 mine_full=367.615946 OK
+C=5 q=[0.0003,0.000303) R=16502 box=(9000,9270,4500,9270) prog_raw=7867.921971876 mine_sel=7867.921977312 diff=5.44e-06 mine_full=7870.884163 OK
+C=4.875 q=[0.32386,0.325479) R=15 box=(3,3,2,3) prog_raw=0.388085260 mine_sel=0.388085260 diff=3.16e-10 mine_full=0.388085 OK
+C=4.875 q=[0.485,0.4875) R=11 box=(2,2,1,2) prog_raw=0.549385088 mine_sel=0.549385088 diff=2.31e-10 mine_full=0.549385 OK
+C=4.875 q=[0.00055,0.000555) R=8784 box=(2000,2060,1000,2060) prog_raw=71.842809464 mine_sel=71.842810885 diff=1.42e-06 mine_full=72.645161 OK
+mismatches: 0
+junction q=fl(0.0003) r=16667 D=E=3000 (qD=0.9000): q*(sum gain+ - sum loss-) = -0.23664  tail_ok=True
+junction q=fl(0.0003) r=16667 D=E=3595 (qD=1.0785): q*(sum gain+ - sum loss-) = -0.19322  tail_ok=True
+junction q=fl(0.0003) r=16667 D=E=3613 (qD=1.0839): q*(sum gain+ - sum loss-) = -0.19395  tail_ok=True
+junction q=fl(0.0003) r=16667 D=E=3631 (qD=1.0893): q*(sum gain+ - sum loss-) = -0.19484  tail_ok=True
+junction q=fl(0.0003) r=16667 D=E=4500 (qD=1.3500): q*(sum gain+ - sum loss-) = -0.37182  tail_ok=True
+junction q=fl(0.0003) r=16667 D=E=6000 (qD=1.8000): q*(sum gain+ - sum loss-) = -1.02742  tail_ok=True

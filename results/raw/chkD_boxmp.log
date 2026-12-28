@@ -1,0 +1,8 @@
+box (1.0795, 1.0849, 1.0795, 1.0849): prog tot=-0.002690 (ok=True)  mp tot=-0.002986  diff=2.96e-04  OK
+box (1.201, 1.207, 1.3822, 1.3891): prog tot=-0.211461 (ok=True)  mp tot=-0.211817  diff=3.56e-04  OK
+box (2.3132, 2.3247, 2.4028, 2.4148): prog tot=-1.783851 (ok=True)  mp tot=-1.784135  diff=2.85e-04  OK
+box (1.922, 1.9316, 2.5173, 2.5299): prog tot=-1.951663 (ok=True)  mp tot=-1.951764  diff=1.01e-04  OK
+box (0.2972, 0.2987, 0.448, 0.4502): prog tot=-0.459370 (ok=True)  mp tot=-0.459439  diff=6.92e-05  OK
+box (0.2275, 0.2286, 0.3261, 0.3278): prog tot=-0.393741 (ok=True)  mp tot=-0.393781  diff=4.03e-05  OK
+box (0.3375, 0.3392, 0.3681, 0.37): prog tot=-0.292319 (ok=True)  mp tot=-0.292377  diff=5.75e-05  OK
+box (1.5434, 1.5511, 2.8195, 2.8336): prog tot=-2.403030 (ok=True)  mp tot=-2.403243  diff=2.13e-04  OK

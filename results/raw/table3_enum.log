@@ -1,0 +1,36 @@
+(r,s)=(3,3): enum7 6 2: n=6 d=2 count=55 profiles=29 pareto=2   [0.0s]
+   Pareto-maximal profiles (f_2..f_3): (9, 4) (10, 0)
+   (P-1-nx)/x^2 from small to large p:  9+4x;  10
+   switches in p:  0.800000000000   exact x: 1/4
+(r,s)=(3,4): enum7 7 3: n=7 d=3 count=1080 profiles=238 pareto=6   [0.0s]
+   Pareto-maximal profiles (f_2..f_4): (10, 10, 5) (15, 13, 4) (16, 7, 2) (16, 10, 0) (18, 4, 1) (21, 0, 0)
+   (P-1-nx)/x^2 from small to large p:  10+10x+5x^2;  15+13x+4x^2;  21
+   switches in p:  0.192582403567, 0.709294019870   exact x: -13/8 + sqrt(265)/8, 3/2 + sqrt(29)/2
+(r,s)=(4,4): enum7 8 3: n=8 d=3 count=2104 profiles=342 pareto=2   [0.0s]
+   Pareto-maximal profiles (f_2..f_4): (18, 16, 5) (21, 0, 0)
+   (P-1-nx)/x^2 from small to large p:  18+16x+5x^2;  21
+   switches in p:  0.849156744094   exact x: -8/5 + sqrt(79)/5
+(r,s)=(5,4): enum7 9 3: n=9 d=3 count=3955 profiles=523 pareto=1   [0.0s]
+   Pareto-maximal profiles (f_2..f_4): (21, 19, 6)
+   (P-1-nx)/x^2 from small to large p:  21+19x+6x^2
+   switches in p:  none   exact x: -
+(r,s)=(6,4): enum7 10 3: n=10 d=3 count=7194 profiles=768 pareto=1   [0.0s]
+   Pareto-maximal profiles (f_2..f_4): (24, 22, 7)
+   (P-1-nx)/x^2 from small to large p:  24+22x+7x^2
+   switches in p:  none   exact x: -
+(r,s)=(3,5): enum7 8 4: n=8 d=4 count=78592 profiles=3154 pareto=16   [0.1s]
+   Pareto-maximal profiles (f_2..f_5): (15, 20, 15, 6) (17, 20, 15, 5) (20, 29, 6, 1) (20, 30, 5, 1) (21, 29, 6, 0) (21, 30, 5, 0) (21, 31, 4, 0) (21, 32, 3, 0) (21, 33, 2, 0) (21, 34, 1, 0) (21, 35, 0, 0) (22, 28, 17, 4) (23, 23, 9, 2) (23, 26, 10, 0) (25, 22, 5, 1) (28, 21, 0, 0)
+   (P-1-nx)/x^2 from small to large p:  15+20x+15x^2+6x^3;  22+28x+17x^2+4x^3;  28+21x
+   switches in p:  0.260326616408, 0.709294019870   exact x: -13/8 + sqrt(265)/8, CRootOf(2*x**3 - 2*x**2 - 8*x - 7, 0)
+(r,s)=(4,5): enum7 9 4: n=9 d=4 count=224559 profiles=5120 pareto=8   [0.7s]
+   Pareto-maximal profiles (f_2..f_5): (15, 20, 15, 6) (21, 35, 0, 0) (26, 34, 21, 5) (27, 16, 9, 2) (29, 21, 0, 0) (30, 10, 5, 1) (31, 1, 0, 0) (36, 0, 0, 0)
+   (P-1-nx)/x^2 from small to large p:  15+20x+15x^2+6x^3;  26+34x+21x^2+5x^3;  36
+   switches in p:  0.111879492117, 0.798464391250   exact x: CRootOf(5*x**3 + 21*x**2 + 34*x - 10, 0), CRootOf(x**3 - 6*x**2 - 14*x - 11, 0)
+(r,s)=(5,5): enum7 10 4: n=10 d=4 count=636569 profiles=8728 pareto=3   [4.6s]
+   Pareto-maximal profiles (f_2..f_5): (30, 40, 25, 6) (31, 1, 0, 0) (36, 0, 0, 0)
+   (P-1-nx)/x^2 from small to large p:  30+40x+25x^2+6x^3;  36
+   switches in p:  0.878928680634   exact x: CRootOf(6*x**3 + 25*x**2 + 40*x - 6, 0)
+(r,s)=(6,5): enum7 11 4: n=11 d=4 count=1847477 profiles=14603 pareto=2   [35.7s]
+   Pareto-maximal profiles (f_2..f_5): (34, 46, 29, 7) (36, 0, 0, 0)
+   (P-1-nx)/x^2 from small to large p:  34+46x+29x^2+7x^3;  36
+   switches in p:  0.959382872923   exact x: CRootOf(7*x**3 + 29*x**2 + 46*x - 2, 0)

@@ -1,0 +1,3 @@
+r=4 t=2 n=6 mode=all leaves=7 profiles=2
+P 0 0 0 0 0 5 1
+P 0 0 0 0 0 6 1

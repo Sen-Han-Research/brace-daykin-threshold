@@ -1,0 +1,16 @@
+== constants for Theorem A (r >= 8) ==
+  N<=160 sub-case: bracket <= 3.736 -0.1861 N
+  Case 2 (N>=161): bracket <= 3.736 -0.0552 N ; value at N=161: -5.154
+  Case 3 (N>=161): bracket <= 4.028 -0.0343 N ; value at N=161: -1.488
+  Case 4 (N>=161): bracket <= 4.208 -0.0718 N ; value at N=161: -7.350
+== constants for Theorem B (r = 7, p <= 2/5) ==
+  N<=250 sub-case: lambda <= 0.6255, bracket <= 3.611 -0.1561 N
+  Case 2 (N>=251): bracket <= 3.611 -0.0290 N ; value at N=251: -3.663
+  Case 3 (N>=251): bracket <= 4.081 -0.0956 N ; value at N=251: -19.915
+  Case 4 (N>=251): bracket <= 4.308 -0.1580 N ; value at N=251: -35.341
+== binomial facts for (H2),(H3):  sum_{i<=d} C(s+3d,i) <= 2^{3d} ==
+  verified (direct for small d, Hoeffding from d = dmax+1 on)
+== independent recheck of (phi): h(rho) + sum_{j>=3} T_j < (6-rho)/2 on [1,7/2], and < 0.68 at rho>=7/2 ==
+  min margin on [1,7/2]: 0.2190
+  rho>=7/2: h + sum T <= 0.6755
+ALL CHECKS PASSED

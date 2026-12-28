@@ -1,0 +1,4 @@
+region A: lam<0.18669, value at N=8: -0.0099, at N=10: -0.1365
+region B, D<=4: Low<4.2174, value at N=28: -5.9496 (linear decreasing; zero at N=13.94)
+region B, D>=5: phi(1.027)<0.74555, value at N=28: -2.7510, slope -0.1895
+ALL CONSTANTS VERIFIED

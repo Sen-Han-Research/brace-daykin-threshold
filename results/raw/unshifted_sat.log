@@ -1,0 +1,6 @@
+n=6 d=2 drop=None INFEASIBLE witness=None 0.0s
+n=6 d=2 drop=(10, 0) OPTIMAL witness=(10, 0) 0.0s
+n=7 d=3 drop=None INFEASIBLE witness=None 0.0s
+n=7 d=3 drop=(16, 7, 2) OPTIMAL witness=(16, 7, 2) 0.0s
+n=8 d=3 drop=None INFEASIBLE witness=None 0.1s
+n=8 d=3 drop=(21, 0, 0) OPTIMAL witness=(19, 0, 0) 0.0s

@@ -1,0 +1,2 @@
+DONE mode=rand seed=12 mut=none time=201s {'fam': 1283, 'inst': 3291708, 'nontriv': 2129565, 'viol': 0, 'cor': 5280, 'cornon': 3197, 'corviol': 0, 'ej': 7680, 'ejviol': 0, 'minslack': 3.183916238244651e-30, 'maxratio': 0.999264880088255, 'ties': 0, 'win_inst': 802244, 'win_nontriv_gpos': 40017, 'win_viol': 0, 'win_maxratio': 0.999264880088255}
+}

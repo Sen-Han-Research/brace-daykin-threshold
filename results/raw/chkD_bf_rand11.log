@@ -1,0 +1,1 @@
+DONE mode=rand seed=11 mut=none time=270s {'fam': 2246, 'inst': 6066688, 'nontriv': 3957288, 'viol': 0, 'cor': 9579, 'cornon': 6004, 'corviol': 0, 'ej': 13842, 'ejviol': 0, 'minslack': 3.183916238244651e-30, 'maxratio': 0.999264880088255, 'ties': 0}

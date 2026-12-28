@@ -1,0 +1,34 @@
+n=10 r=3 t=2: families 40, instances 558, failures so far 0
+n=11 r=4 t=2: families 40, instances 497, failures so far 0
+n=12 r=5 t=2: families 30, instances 777, failures so far 0
+n=12 r=4 t=3: families 30, instances 716, failures so far 0
+n=13 r=5 t=3: families 15, instances 1074, failures so far 0
+n=13 r=4 t=2: families 15, instances 277, failures so far 0
+n=14 r=5 t=2: families 8, instances 206, failures so far 0
+n=14 r=4 t=3: families 8, instances 245, failures so far 0
+TOTAL {'fam': 186, 'inst': 4350, 'FAIL': 0, 'tight': 839}
+by (|Q|, sigma, e, a0): [instances, tight]
+   (1, 1, 0, 1) [218, 77]
+   (1, 1, 1, 1) [247, 111]
+   (1, 1, 2, 1) [283, 107]
+   (1, 1, 3, 1) [118, 70]
+   (1, 2, 0, 1) [145, 0]
+   (1, 2, 0, 2) [145, 79]
+   (1, 2, 1, 1) [83, 0]
+   (1, 2, 1, 2) [83, 70]
+   (2, 0, 0, 1) [141, 11]
+   (2, 0, 1, 1) [108, 0]
+   (2, 0, 2, 1) [175, 0]
+   (2, 0, 3, 1) [256, 0]
+   (2, 0, 4, 1) [151, 0]
+   (2, 1, 0, 1) [183, 0]
+   (2, 1, 0, 2) [183, 69]
+   (2, 1, 1, 1) [324, 0]
+   (2, 1, 1, 2) [324, 0]
+   (2, 1, 2, 1) [223, 0]
+   (2, 1, 2, 2) [223, 0]
+   (2, 2, 0, 1) [245, 0]
+   (2, 2, 0, 2) [245, 0]
+   (2, 2, 0, 3) [245, 245]
+   (3, 0, 0, 1) [1, 0]
+   (3, 0, 0, 2) [1, 0]

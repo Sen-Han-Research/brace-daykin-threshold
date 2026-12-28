@@ -1,0 +1,20 @@
+deterministic done 0.1s
+seed 1 random families 3254 generator audits 464 time 60s
+  BR_inst                                  17406
+  E2E_inst                                 1666
+  FIN_inst                                 14530
+  ID_inst                                  17406
+  S1_equality                              766
+  S1_fails_when_D<=4(neg.control)          1934
+  S1_inst                                  878
+  S1g_inst                                 9846
+  S2_equality                              69
+  S2_fails_when_D<=2(neg.control)          760
+  S2_inst                                  356
+  S2g_inst                                 4290
+  SB_inst                                  50154
+  families                                 3295
+  families_notin_K1                        1586
+  frankl                                   8
+  worst values (must be <=0, resp. <0 for E2E_Br/FIN): {'E2E_Br': np.float64(-5.6000000000000005), 'FIN': -0.06530612244897954, 'BR1': np.float64(-0.1101618183631512), 'S1g': np.float64(-0.0022888331024930753), 'S2g': np.float64(-2.079384749963551e-05), 'crudeA': np.float64(-5.463500000000001)}
+VIOLATIONS: 0

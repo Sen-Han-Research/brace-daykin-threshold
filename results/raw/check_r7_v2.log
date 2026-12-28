@@ -1,0 +1,2 @@
+r>=7, rho in [1,7/2]: certified, min margin 0.22080027593004442 near rho 1.185
+rho>=7/2: need (rho-1)/2>=5/4 > 0.675610990624522
