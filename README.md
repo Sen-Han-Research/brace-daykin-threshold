@@ -108,7 +108,7 @@ responsibility for the content.
 
 Sen Han, *Non-trivial multiply intersecting families under the p-biased measure: Tokushige's conjecture, the
 threshold above 1/2, and t-intersecting families*, draft, version 1 (28 December 2026),
-https://github.com/Sen-Han-Research/brace-daykin-threshold. (A DOI will be added here once the Zenodo record exists.)
+Zenodo, https://doi.org/10.5281/zenodo.25719939. Repository: https://github.com/Sen-Han-Research/brace-daykin-threshold.
 
 ## License
 
